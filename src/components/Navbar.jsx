@@ -1,5 +1,5 @@
 import React from 'react'
-
+import { navLinks } from '../constants';
 
 const Navbar = () => {
     return (
@@ -9,14 +9,7 @@ const Navbar = () => {
 
                 <ul>
                     {
-                        [
-                            { label: 'Store' },
-                            { label: 'Mac' },
-                            { label: 'iPhone' },
-                            { label: 'Watch' },
-                            { label: 'Vision' },
-                            { label: 'Airpods' },
-                        ].map((link) => (
+                        navLinks.map((link) => (
                             <li key={link.label}>
                                 <a href={link.label}>{link.label}</a>
                             </li>
