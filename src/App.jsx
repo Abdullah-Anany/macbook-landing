@@ -5,6 +5,7 @@ import ProductViewer from './components/ProductViewer'
 import { ScrollTrigger, SplitText } from 'gsap/all'
 import gsap from 'gsap'
 import Showcase from './components/Showcase'
+import Features from './components/Features'
 
 gsap.registerPlugin(ScrollTrigger);
 
@@ -16,6 +17,7 @@ const App = () => {
             <Hero />
             <ProductViewer />
             <Showcase />
+            <Features />
         </div>
 
     )
